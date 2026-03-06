@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.box {
+    width: 30%;
+    margin: 40px auto;
+}
+button {
+    cursor: pointer;
+}
+
+tr {
+    text-align: center;
+}
+.panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead{
+    margin-top: 40px;
+}

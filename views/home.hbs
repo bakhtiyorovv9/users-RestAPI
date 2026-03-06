@@ -1,0 +1,39 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Home</title>
+        <link rel="stylesheet" href="/css/style.css" />
+    </head>
+    <body>
+  <div class="box">
+    <div class="panel">
+      <h1>Users</h1>
+      <button>Add</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Password</th>
+          <th>Username</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each users}}
+          <tr>
+            <td>{{id}}</td>
+            <td>{{name}}</td>
+            <td>{{phone}}</td>
+            <td>{{pass}}</td>
+            <td>{{userName}}</td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
