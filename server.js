@@ -20,7 +20,7 @@ app.engine(
 );
 
 app.set("view engine", "hbs");
-app.set("views", "./views");
+app.set("views","./views");
 app.use(express.static("public"));
 
 const __filename = fileURLToPath(import.meta.url);
